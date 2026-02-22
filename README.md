@@ -1,2 +1,2 @@
-# App-control-asistencia-aprendices-
+# App-control-asistencia-
 Aplicación web/Mobile diseñada para gestionar el registro, seguimiento y reporte de asistencia, optimizando los procesos administrativos del programa.
